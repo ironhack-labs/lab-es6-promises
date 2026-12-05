@@ -82,6 +82,9 @@ obtainInstruction('steak', 0)
     document.querySelector("#steak").innerHTML += `<li>${step8}</li>`
     return obtainInstruction('steak', 8)
   })
+  .catch((error)=>{console.log(error);
+
+  });
   // ... Your code here
 
 
