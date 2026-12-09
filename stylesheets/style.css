@@ -51,7 +51,7 @@ ol {
 
 li::before {
   content: counter(li);
-  color: white;
+  color: rgb(247, 247, 247);
   display: inline-block;
   width: 1em;
   margin-left: -0.5em;
